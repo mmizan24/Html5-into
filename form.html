@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pitha Ghor head</title>
+
+    <style>
+
+        form .basic-info label {
+            display: block;
+            margin-top: 10px;
+            padding: 5px;
+        }
+    </style>
 </head>
 <body>
     <head>
@@ -15,13 +24,15 @@
          <section>
             <h2>Jamal Mother Pitha Ghar </h2>
             <form >
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="" placeholder="enter your name">
+                <fieldset class="basic-info">
+                    <legend > Basic Information </legend>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="" placeholder="enter your name">
 
-                <label for="email">Your email</label>
-                <input type="email" id="email" ="" placeholder="enter your email"> 
+                   <label for="email">Your email</label>
+                   <input type="email" id="email" ="" placeholder="enter your email"> 
                 
-                
+                </fieldset>
 
                 <fieldset >
                     <legend>Pitha infromation </legend>
@@ -59,10 +70,19 @@
                         <option value="french salad">French Salad</option>
                         <option value="green salad">Green Salad</option>
                     </select>   
-,                </fieldset>
+                </fieldset>
+                <fieldset>
+                    <legend>Basic Information </legend>
+                    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="enter your comments here"></textarea>
 
-                <label for="comments">Additional Comments</label>
-                <textarea id="comments" name="comments" rows="4" cols="50" placeholder="enter your comments here"></textarea>
+                
+                
+                </fieldset>
+
+
+
+
+    
 
                 <button type="submit">Submit</button>
                 <button type="reset">clear</button>
